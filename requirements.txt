@@ -1,0 +1,14 @@
+# Shared environment for the IV surface / delta hedging project (Python 3.11)
+# CPU-only PyTorch (smaller download). For a GPU build, see README.md.
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+numpy==2.4.6
+pandas==3.1.2
+pyarrow==26.0.1
+scipy==1.17.1
+scikit-learn==1.9.1
+statsmodels==0.15.0
+torch==2.15.0
+matplotlib==3.11.2
+jupyterlab==4.7.0
+tqdm==4.70.2
